@@ -178,7 +178,7 @@ export function bestAuthz(counts: Map<string, number>): {
   return { authz: ambiguous ? null : authz, hits, ambiguous };
 }
 
-export interface AuthzTally {
+interface AuthzTally {
   url: Map<string, number>;
   loginJson: Map<string, number>;
 }
