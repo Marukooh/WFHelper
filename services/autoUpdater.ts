@@ -225,7 +225,9 @@ export function initialize(windowRef: import("electron").BrowserWindow): void {
 
   if (!shouldEnableAutoUpdater()) {
     setUpdateState("disabled", {
-      message: "Auto-update disabled in development mode.",
+      message: app.isPackaged
+        ? "Updates are managed outside the app (for example by your system package manager)."
+        : "Auto-update disabled in development mode.",
     });
     log.info("Auto-updater disabled");
     return;
