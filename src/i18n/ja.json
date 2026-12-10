@@ -2663,5 +2663,6 @@
   "missions.comparedWith": "{time}のインベントリと比較",
   "missions.column.plat": "プラチナ",
   "missions.platValueHint": "獲得した全アイテムのwarframe.market価格の合計",
-  "missions.ducatValueHint": "獲得した全アイテムのデュカット価値の合計"
+  "missions.ducatValueHint": "獲得した全アイテムのデュカット価値の合計",
+  "market.statusChangeFailed": "ステータスの変更に失敗しました: {error}"
 }
